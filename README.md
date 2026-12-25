@@ -37,6 +37,6 @@ Es una demostración técnica. No es una oferta de venta, un proyecto aprobado n
 
 ## Licencia
 
-Copyright © 2026 Raymond Bernardo Paradell Díaz. Todos los derechos reservados.
+Copyright © 2026 Raymond Bernardo Paradell Martínez. Todos los derechos reservados.
 
 Puedes ver el proyecto y compartir su enlace. Para copiarlo, modificarlo o reutilizarlo necesitas autorización escrita. Lee [LICENSE](LICENSE).
