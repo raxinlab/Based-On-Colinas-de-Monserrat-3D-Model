@@ -2,7 +2,10 @@
 
 Prototipo 3D interactivo de una comunidad residencial en Santo Domingo. Se gira, se acerca y se recorre desde el navegador, en computadora o celular.
 
-## Qué se puede hacer
+> [!IMPORTANT]
+> **Este proyecto es solo un ejemplo de lo que se puede hacer.** El mapa marcado no es exacto: el límite incluye terrenos que **no pertenecen** a Colinas de Monserrat. No representa la propiedad real, sus linderos ni un plan de construcción sobre esos terrenos.
+
+## Qué se puede hacer en el visor
 
 - Saltar entre cinco vistas: General, Planta, Plaza, Residencial y Huertos.
 - Tocar un edificio para ver sus pisos y su altura estimada.
@@ -10,7 +13,7 @@ Prototipo 3D interactivo de una comunidad residencial en Santo Domingo. Se gira,
 
 ## Cómo está hecho
 
-1. El límite y la escala se midieron sobre una imagen satelital.
+1. El límite se marcó de forma aproximada sobre una imagen satelital, y de ahí salió la escala.
 2. Los edificios, calles y estanques se calcaron sobre una vista conceptual generada con IA.
 3. Un script de Python construye el modelo en Blender 5.3.
 4. El modelo se exporta a glTF, se comprime y se muestra con [three.js](https://threejs.org).
@@ -21,11 +24,14 @@ Todo el sitio es un solo archivo, `index.html`. Para verlo en tu equipo, ábrelo
 
 | Dato | Origen |
 |---|---|
-| Límite y escala | Medidos sobre satélite, aproximados |
+| Límite del terreno | Inexacto: incluye terrenos que no pertenecen a Colinas de Monserrat |
+| Escala | Aproximada, medida sobre satélite |
 | Posición de los edificios | Calcada de una vista conceptual |
 | Alturas y número de pisos | Estimados |
 | Árboles y mobiliario | Decorativos |
 | Relieve | No incluido: el terreno se muestra plano |
+
+Las casas grises del modelo representan construcciones que ya existen en la zona y no forman parte de ninguna propuesta.
 
 Es una demostración técnica. No es una oferta de venta, un proyecto aprobado ni un plano profesional.
 
