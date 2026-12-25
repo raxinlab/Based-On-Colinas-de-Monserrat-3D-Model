@@ -35,6 +35,11 @@ Las casas grises del modelo representan construcciones que ya existen en la zona
 
 Es una demostración técnica. No es una oferta de venta, un proyecto aprobado ni un plano profesional.
 
+## Autoría
+
+- **Autor:** Raymond Bernardo Paradell Martínez ([@raxinlab](https://github.com/raxinlab), [RaxLab.Tech](https://raxlab.tech))
+- **Coautor:** Claude, asistente de IA de Anthropic
+
 ## Licencia
 
 Copyright © 2026 Raymond Bernardo Paradell Martínez. Todos los derechos reservados.
