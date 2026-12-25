@@ -1,0 +1,53 @@
+LICENCIA DE USO RESTRINGIDO - TODOS LOS DERECHOS RESERVADOS
+
+Copyright (c) 2026 Raymond Bernardo Paradell Díaz
+
+1. OBRA
+   "La Obra" es el modelo 3D, el visor web, su código, sus textos y su
+   presentación, tal como se incluyen en este repositorio y en el sitio web
+   publicado a partir de él, en la medida en que el titular tenga derechos
+   sobre ellos.
+
+2. LO QUE SE PERMITE
+   Sin costo y sin pedir permiso, cualquier persona puede:
+   a) ver la Obra y usarla de forma interactiva en el sitio web publicado por
+      el titular;
+   b) compartir el enlace a ese sitio o a este repositorio.
+   Se mantienen además los derechos que los Términos de Servicio de GitHub
+   conceden a sus usuarios sobre los repositorios públicos.
+
+3. LO QUE NO SE PERMITE SIN AUTORIZACIÓN ESCRITA DEL TITULAR
+   a) copiar, redistribuir o volver a publicar la Obra, completa o en parte;
+   b) extraer el modelo 3D o reutilizar el código;
+   c) modificarla o crear obras derivadas;
+   d) usarla con fines comerciales, venderla o sublicenciarla;
+   e) presentarla como propia o quitar este aviso;
+   f) usarla para entrenar modelos de inteligencia artificial.
+
+4. MATERIAL DE TERCEROS
+   Esta licencia no cubre el material de terceros, que conserva la suya:
+   - three.js: licencia MIT, https://github.com/mrdoob/three.js
+   - Familjen Grotesk: SIL Open Font License 1.1, vía Google Fonts
+   Tampoco reclama derechos sobre el lugar real, su nombre, las
+   construcciones existentes ni las imágenes usadas como referencia.
+
+5. NATURALEZA DEL PROYECTO
+   Es una demostración técnica con medidas aproximadas. No es una oferta de
+   venta, un proyecto aprobado ni un plano profesional, y no debe usarse para
+   construir, tasar o invertir.
+
+6. SIN GARANTÍA
+   La Obra se ofrece "tal cual", sin garantías de ningún tipo. En la medida en
+   que la ley lo permita, el titular no responde por daños derivados de su uso.
+
+7. PERMISOS
+   Para pedir autorización: https://raxlab.tech o https://github.com/raxinlab
+
+------------------------------------------------------------------------------
+ENGLISH SUMMARY (the Spanish text prevails)
+
+Copyright (c) 2026 Raymond Bernardo Paradell Díaz. All rights reserved.
+You may view the work on the website published by the copyright holder and
+share links to it. Copying, redistributing, modifying, extracting the 3D model,
+commercial use and AI training require prior written permission. Third-party
+components keep their own licenses. Provided "as is", without warranty.
